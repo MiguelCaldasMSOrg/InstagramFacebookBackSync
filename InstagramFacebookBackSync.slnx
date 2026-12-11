@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InstagramFacebookBackSync.Cli/InstagramFacebookBackSync.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InstagramFacebookBackSync.Cli.Tests/InstagramFacebookBackSync.Cli.Tests.csproj" />
+  </Folder>
+</Solution>
